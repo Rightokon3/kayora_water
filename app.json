@@ -17,7 +17,8 @@
         "backgroundImage": "./assets/images/kayora-logo.png",
         "monochromeImage": "./assets/images/kayora-logo.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.kayorawater.app"
     },
     "web": {
       "output": "static",
@@ -35,11 +36,18 @@
           }
         }
       ],
-      "expo-secure-store"
+      "expo-secure-store",
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "2775ea7a-1229-4753-8904-54806c1c255f"
+      }
     }
   }
 }
